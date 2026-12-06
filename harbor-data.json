@@ -1,0 +1,34 @@
+{
+  "project": "testproject",
+  "repositories": [
+    {
+      "id": 1,
+      "name": "testproject/alpine",
+      "project_id": 1,
+      "pull_count": 0,
+      "creation_time": "2026-12-01T10:00:00.000Z",
+      "update_time": "2026-12-01T10:00:00.000Z",
+      "artifacts": [
+        {
+          "id": 1,
+          "digest": "sha256:a1b2c3d4e5f60718293a4b5c6d7e8f901a2b3c4d5e6f708192a3b4c5d6e7f809",
+          "size": 2048,
+          "push_time": "2026-12-01T10:00:00.000Z",
+          "repository_id": 1,
+          "tags": [
+            {
+              "id": 1,
+              "name": "latest",
+              "artifact_id": 1,
+              "repository_id": 1,
+              "push_time": "2026-12-01T10:00:00.000Z",
+              "pull_time": null,
+              "signed": false,
+              "immutable": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
